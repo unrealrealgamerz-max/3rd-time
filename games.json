@@ -1,5 +1,40 @@
 [
   {
+    "title": "TrimForge Studio [$19.00]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://hamonunbound.itch.io/trimforge-studio"
+  },
+  {
+    "title": "Toys vs Monsters – Demo [Free] [Strategy]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://mistimoon.itch.io/toys-vs-monsters-demo"
+  },
+  {
+    "title": "Neon Grand Prix [Free] [Racing]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://semi465.itch.io/neon-grand-prix"
+  },
+  {
+    "title": "Package-X (GBC) [Free] [Survival]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://staralphagames.itch.io/package-x-gbc"
+  },
+  {
+    "title": "Retro Farm Animals Pixel Art Pack — 12 x 16-bit Icons [$8.00]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://pickfallstriani.itch.io/retro-farm-animals-pixel-art-pack-12-x-16-bit-icons"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
