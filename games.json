@@ -1,5 +1,40 @@
 [
   {
+    "title": "That Time I... [Free] [Platformer]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://ynullashaa.itch.io/that-time"
+  },
+  {
+    "title": "Pharaoh&#039;s Match-3 [Free]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://rawan-a.itch.io/pharaohs-match-3"
+  },
+  {
+    "title": "bedwars 2d multiplayer [Free] [Windows] [macOS] [Linux]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://ahmad3553.itch.io/bedwars-2d-multiplayer"
+  },
+  {
+    "title": "Raycast for Playdate [Free] [Shooter]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://twohandslab.itch.io/raycast-for-playdate"
+  },
+  {
+    "title": "Room Shift [Free] [Puzzle]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://walkindizaster.itch.io/room-shift"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
