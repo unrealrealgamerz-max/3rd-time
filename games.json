@@ -1,5 +1,40 @@
 [
   {
+    "title": "Whodunit [Free] [Puzzle]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://microsas.itch.io/whodunit-logic-mystery"
+  },
+  {
+    "title": "Out in the streets [£1.00] [Survival]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://blademaze3.itch.io/out-in-the-streets"
+  },
+  {
+    "title": "Solitaire [Free] [Card Game]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://microsas.itch.io/klondike-solitaire-winnable"
+  },
+  {
+    "title": "Durian Gambler [$2.99] [Simulation]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://awss1630.itch.io/durian-gambler"
+  },
+  {
+    "title": "serpimaticas-game [Free] [Educational] [Windows]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://kairox-bot.itch.io/serpimaticas-game"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
