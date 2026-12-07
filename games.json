@@ -1,5 +1,40 @@
 [
   {
+    "title": "Kinked Fury (Demo) [Free] [Action] [Windows]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://end-of-the-watch.itch.io/kinked-fury-demo"
+  },
+  {
+    "title": "Take the Cards Demo [Free] [Other]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://jabbo-game.itch.io/take-the-cards"
+  },
+  {
+    "title": "Parry Master [Free] [Action]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://ggabdulalah.itch.io/parry-master"
+  },
+  {
+    "title": "The Last Blacksmith: Wall of Survival [Free] [Strategy]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://testgameuser.itch.io/the-last-blacksmith"
+  },
+  {
+    "title": "White Silence [Free] [Role Playing] [Windows]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://archegonosgames.itch.io/white-silence"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
