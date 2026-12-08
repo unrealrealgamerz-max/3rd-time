@@ -1,5 +1,40 @@
 [
   {
+    "title": "The Wall Between Us [Free] [Adventure]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://mmmcarter.itch.io/the-wall-between-us"
+  },
+  {
+    "title": "生命规则书：四季（Life Rules:Four Seasons） [Free] [Puzzle] [Windows]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://pandasleague.itch.io/lrfs"
+  },
+  {
+    "title": "Missä Maija on? [Free] [Visual Novel] [Windows] [macOS]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://peppermintchili.itch.io/missa-maija-on"
+  },
+  {
+    "title": "Containment [Free] [Action]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://tholstein3.itch.io/containment"
+  },
+  {
+    "title": "Checkout at 2:14 AM — Interactive Browser Cold Case [Free] [Puzzle]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://playrify.itch.io/checkout-at-214-am"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
