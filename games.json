@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "title": "Keep the Last Train Running [$6.99] [Action] [Windows]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://night-coupler-games.itch.io/keep-the-last-train-running"
+  },
+  {
+    "title": "IN HIS VOICE [Free] [Interactive Fiction] [Windows] [macOS] [Linux]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://kippensq.itch.io/in-his-voice"
+  },
+  {
+    "title": "RUNGARVE [Free] [Racing]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://catchy5.itch.io/rungarve"
+  },
+  {
+    "title": "mattu colour book [Free] [Educational]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://mattugamers.itch.io/mattu-colour-book"
+  },
+  {
+    "title": "NexoBank [Free] [Educational]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://samiinchima.itch.io/nexobank"
+  }
+]
