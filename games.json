@@ -1,5 +1,40 @@
 [
   {
+    "title": "Első játékom készlet a videómhoz [napirend] [Free]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://csendes-hullam.itch.io/els-jtkom-kszlet-a-videmhoz-napirend"
+  },
+  {
+    "title": "The Animatronic - Jammo [Free]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://sollaf-mustafa.itch.io/the-animatronic-jammo"
+  },
+  {
+    "title": "Borrowed Noon [Free] [Puzzle]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://lyjlcbhtq.itch.io/borrowed-noon"
+  },
+  {
+    "title": "Bella &amp; Joanna [v0.1] [Free] [Visual Novel] [Windows]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://liebenthal.itch.io/bella-joanna"
+  },
+  {
+    "title": "TheWood [Free] [Platformer]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://awretfors.itch.io/the-wood"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
