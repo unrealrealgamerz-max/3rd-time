@@ -1,5 +1,40 @@
 [
   {
+    "title": "Glitch Grid [$15.00] [Puzzle]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://batmantheomega04.itch.io/glitchgrid"
+  },
+  {
+    "title": "Hinterlands [Free] [Role Playing] [Windows] [macOS]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://gameheads.itch.io/hinterlands"
+  },
+  {
+    "title": "CROWNFALL [Free] [Strategy] [Windows] [macOS] [Linux]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://mwolcf.itch.io/crownfall"
+  },
+  {
+    "title": "Piñata Despapaye [Free] [Action] [Windows] [macOS]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://gameheads.itch.io/pinata-despapaye"
+  },
+  {
+    "title": "Zumbie Strike [Free] [Survival]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://megagds.itch.io/zumbie-strike"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
