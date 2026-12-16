@@ -1,5 +1,40 @@
 [
   {
+    "title": "Beyond The Trail [Free] [Racing]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://arhanimaji.itch.io/beyond-the-trail"
+  },
+  {
+    "title": "The Haunting of Rosewood Mansion [Free] [Puzzle]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://darkwhitestudios.itch.io/haunting-of-rosewood-manor"
+  },
+  {
+    "title": "Midnight Mart: กะดึก ซูเปอร์มาร์เ��็ต [Free] [Simulation]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://vixiecat.itch.io/midnightmart"
+  },
+  {
+    "title": "Beat Clash — Street Rhythm Brawler [Free] [Fighting]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://vincent9801.itch.io/beat-clash"
+  },
+  {
+    "title": "Ludo [Free] [Strategy]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://belmond12.itch.io/ludo"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
