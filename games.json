@@ -1,5 +1,40 @@
 [
   {
+    "title": "Hexel [Free] [Strategy]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://akikoh.itch.io/hexel"
+  },
+  {
+    "title": "Spacer [Low Effort Jam 27] [Free] [Racing]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://threat3n.itch.io/spacer-low-effort-jam-27"
+  },
+  {
+    "title": "The Aircraft Simulator [Free] [Simulation]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://aviaworks.itch.io/the-aircraft-simulator"
+  },
+  {
+    "title": "The sea has a life, the sea has a heart. Want to take a trip to the beach and go diving to see the coral? [Free] [Windows]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://qodexy-studio.itch.io/the-sea-has-a-life-of-its-own"
+  },
+  {
+    "title": "Light Runner [Free] [Action]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://at-least-once.itch.io/light-runner"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
