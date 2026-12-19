@@ -1,5 +1,40 @@
 [
   {
+    "title": "CarCraft [Free] [Action] [Windows]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://pizzaqa.itch.io/carcraft"
+  },
+  {
+    "title": "BitKill [Free] [Fighting]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://miskeys.itch.io/bitkill"
+  },
+  {
+    "title": "ОРГАН 3-в-1 — Дуо · Естрада · Синт [Free] [Simulation]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://leos-studio.itch.io/organ-3v1"
+  },
+  {
+    "title": "Melon Playground PC: Standalone Windows Sandbox &amp; Mod Loader [Free] [Simulation] [Windows]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://palepath70.itch.io/melonplaygroundpc-palep"
+  },
+  {
+    "title": "Hoardbreaker [Free] [Action]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://hermeteus.itch.io/hoardbreaker"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
