@@ -1,5 +1,40 @@
 [
   {
+    "title": "pancake taggers [Free]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://banananavrgt.itch.io/pancake-taggers"
+  },
+  {
+    "title": "BrainBlitz [Free] [Puzzle]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://bejjagames.itch.io/brainblitz"
+  },
+  {
+    "title": "Amber Table [Free] [Windows] [macOS] [Linux] [Android]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://1247387564.itch.io/amber-table"
+  },
+  {
+    "title": "Sweep [Free] [Puzzle]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://bejjagames.itch.io/sweep"
+  },
+  {
+    "title": "Invasion [Free] [Shooter]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://rikku33.itch.io/invasion"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
