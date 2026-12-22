@@ -1,5 +1,40 @@
 [
   {
+    "title": "Crab &amp; Four [Free] [Adventure]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://hadeela.itch.io/mother-crab"
+  },
+  {
+    "title": "STRIKEVEX - 3D Arena Fighting Game [Free] [Fighting]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://onebulletphysicspuzzle.itch.io/strikevex"
+  },
+  {
+    "title": "Cloudshot [Free] [Strategy] [Windows] [Linux]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://doomhyenadev.itch.io/cloudshot"
+  },
+  {
+    "title": "Sixth sense [Free] [Puzzle]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://hasratovelmargmailcom.itch.io/sixth-sense"
+  },
+  {
+    "title": "Let There Be Quarks (dev) [Free] [Simulation]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://laserless.itch.io/let-there-be-quarks-dev"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
