@@ -1,5 +1,40 @@
 [
   {
+    "title": "Nine Little Cases [Free] [Puzzle]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://relayrev.itch.io/nine-little-cases"
+  },
+  {
+    "title": "Mad Ned Spread Bread At Bed [Free]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://isaakios.itch.io/spread"
+  },
+  {
+    "title": "午睡 The Afternoon Nap [Free] [Adventure]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://lyh-lyh.itch.io/wushui"
+  },
+  {
+    "title": "Married by Midnight — A Mystery for Two [$12.00] [Puzzle]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://kitequarry.itch.io/married-by-midnight"
+  },
+  {
+    "title": "Wanted Tomorrow — A Museum Mystery for Two [$12.00] [Puzzle]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://kitequarry.itch.io/wanted-tomorrow"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
