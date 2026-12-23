@@ -1,5 +1,40 @@
 [
   {
+    "title": "Mossbound [Free] [Strategy]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://sbeko.itch.io/mossbound"
+  },
+  {
+    "title": "spaceship [Free] [Puzzle]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://hanatoubal.itch.io/spaceship"
+  },
+  {
+    "title": "Scoundrel [Free] [Card Game] [Windows] [Android]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://redhairedfool.itch.io/scoundrel"
+  },
+  {
+    "title": "Northern Retreat [Free] [Shooter]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://polararcade.itch.io/northern-retreat"
+  },
+  {
+    "title": "HUNGER IN THE RAIN — The Game [$2.99] [Action]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://mangaboy.itch.io/hunger-in-the-rain-the-game"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
