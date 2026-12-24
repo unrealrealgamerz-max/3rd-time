@@ -1,5 +1,40 @@
 [
   {
+    "title": "Boom Lah! [Free] [Action]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://nebriselabs.itch.io/boom-lah"
+  },
+  {
+    "title": "Harbor Kitchen: Merge &amp; Renovate [Free] [Puzzle]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://papa-world.itch.io/harbor-kitchen-merge-renovate"
+  },
+  {
+    "title": "Ascua [$1.00] [Role Playing] [Windows] [Android]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://kingdrax-studio.itch.io/ascua"
+  },
+  {
+    "title": "Live Together [Free] [Simulation] [Windows]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://snugmuggames.itch.io/live-together"
+  },
+  {
+    "title": "REVLINE DEMO v0.1 [Free] [Racing]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://bndixh.itch.io/revline-demo-v01"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
