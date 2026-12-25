@@ -1,5 +1,40 @@
 [
   {
+    "title": "LIMEN [Free] [Adventure]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://avbarber.itch.io/limen"
+  },
+  {
+    "title": "Episode 118 - Corruo (Early Access) [$5.00]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://objectified.itch.io/ep118"
+  },
+  {
+    "title": "Smile C op [Free] [Action]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://crxyzghoul.itch.io/smile-c-op"
+  },
+  {
+    "title": "NOEND VR [Free]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://ketchup-studio.itch.io/noend"
+  },
+  {
+    "title": "Umbra Zero [Free] [Shooter]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://sergio83.itch.io/umbra-zero"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
