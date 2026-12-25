@@ -1,5 +1,40 @@
 [
   {
+    "title": "Breakout Zoo - free demo [Free] [Simulation]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://jesmore23.itch.io/breakout-zoo-free-demo"
+  },
+  {
+    "title": "Breakout Zoo [$7.99] [Simulation]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://jesmore23.itch.io/breakout-zoo"
+  },
+  {
+    "title": "Сингулярність Всесвіту [Free] [Action]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://leoni-studio.itch.io/synhuliarnist-vsesvitu"
+  },
+  {
+    "title": "Sprunki Misfitmix redone [Free]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://kig-dref.itch.io/sprunki-misfitmix-redone"
+  },
+  {
+    "title": "NEON PROTOCOL: Free Edition [Free] [Action] [Windows] [macOS] [Linux]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://laserda.itch.io/neon-protocol-free"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
