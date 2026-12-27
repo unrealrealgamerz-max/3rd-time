@@ -1,5 +1,40 @@
 [
   {
+    "title": "COGS [Free] [Shooter] [Windows]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://gfu-dev.itch.io/cogs"
+  },
+  {
+    "title": "Mittens Apart [Free] [Puzzle]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://norawu688.itch.io/mittens-apart"
+  },
+  {
+    "title": "Jelly-Dino [Free] [Platformer]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://mr-stick-123.itch.io/jelly-dino"
+  },
+  {
+    "title": "Bulwalk [Free] [Adventure] [Windows]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://sandstudio1.itch.io/bulwalk"
+  },
+  {
+    "title": "Primal Galaxy: Dino Conquest [Free] [Strategy]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://primalgamesstudio.itch.io/primal-galaxy"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
