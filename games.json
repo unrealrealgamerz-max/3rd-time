@@ -1,5 +1,40 @@
 [
   {
+    "title": "Vetropolis [Free] [Simulation]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://paulothevet.itch.io/vetropolis"
+  },
+  {
+    "title": "Save David V2 [Free] [Adventure] [Windows]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://filiplacic.itch.io/savedavid2"
+  },
+  {
+    "title": "Pak Us Fan Retake [Free] [Android]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://cubicbezier.itch.io/pak-us-fan-retake"
+  },
+  {
+    "title": "Grey Badge [Free] [Action] [Android]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://fundamentalskies.itch.io/grey-badge"
+  },
+  {
+    "title": "Undertow [Free] [Adventure]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://spiderman-jake99.itch.io/undertow"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
