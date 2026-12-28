@@ -1,5 +1,40 @@
 [
   {
+    "title": "Click [Free] [Survival]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://leypus-code.itch.io/click"
+  },
+  {
+    "title": "Rainline Demo [Free] [Action] [Windows]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://dogukanlive.itch.io/rainline-demo"
+  },
+  {
+    "title": "Farmingo [Free] [Strategy]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://fat-snail-games.itch.io/farmingo"
+  },
+  {
+    "title": "TRASH CARD KING — Dig. Rip. Sell. Rule the Dumpster. [$4.69] [Simulation]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://habaneroht.itch.io/trash-card-king"
+  },
+  {
+    "title": "No Kind [Free] [Shooter] [Windows] [macOS] [Linux]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://aleris.itch.io/no-kind"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
