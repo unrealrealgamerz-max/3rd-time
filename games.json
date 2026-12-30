@@ -1,5 +1,40 @@
 [
   {
+    "title": "Over The Swarm - Demo Version [Free] [Shooter] [Windows] [macOS] [Linux]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://dgdev91.itch.io/over-the-swarm-demo"
+  },
+  {
+    "title": "Over The Swarm [$2.99] [Shooter] [Windows] [macOS] [Linux]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://dgdev91.itch.io/over-the-swarm"
+  },
+  {
+    "title": "Inkonflict [Free] [Shooter]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://paitonic.itch.io/inkonflict"
+  },
+  {
+    "title": "Prism Grid [Free] [Puzzle]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://hvk-kaeru.itch.io/prism-grid"
+  },
+  {
+    "title": "Chai Dash [Free]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://ullahkhana1gmailcom.itch.io/chai-dash"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
