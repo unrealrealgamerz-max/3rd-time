@@ -1,5 +1,40 @@
 [
   {
+    "title": "No Cats Here [Free] [Action]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://jasperwyy.itch.io/no-cats-here"
+  },
+  {
+    "title": "Tactical Error: They Call Me Oni (Demo) [Free] [Action]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://tactical-mistake.itch.io/they-call-me-oni"
+  },
+  {
+    "title": "Fruit Island Quest [Free] [Puzzle]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://dreamspark-games.itch.io/fruit-island-quest"
+  },
+  {
+    "title": "The Secret of the Missing Person Poster [$1.00] [Adventure] [Windows]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://kelunnen.itch.io/the-secret-of-the-missing-person-poster"
+  },
+  {
+    "title": "Orbe [Free] [Puzzle]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://farfadet46.itch.io/orbe"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
