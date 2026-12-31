@@ -1,5 +1,40 @@
 [
   {
+    "title": "Cardventure [Free] [Card Game]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://frame-friends.itch.io/cardventure"
+  },
+  {
+    "title": "Trolls Racing [Free] [Racing]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://brunofleafan.itch.io/trolls-racing"
+  },
+  {
+    "title": "Owe Benny: The Corner &amp; The Crew [Free] [Simulation]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://krustyketchup.itch.io/owebenny"
+  },
+  {
+    "title": "Tidebell [Free] [Action]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://d13g0arj.itch.io/tidebell"
+  },
+  {
+    "title": "Duel360 — Sounds by ElevenLabs [Free] [Action] [Windows]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://shadow6man.itch.io/duel360"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
