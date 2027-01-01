@@ -1,5 +1,40 @@
 [
   {
+    "title": "The Shattered Alliance [$15.00] [Shooter] [Windows]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://rms-games.itch.io/the-shattered-alliance"
+  },
+  {
+    "title": "Rune Riot [Free] [Action]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://greegorin08.itch.io/rune-riot"
+  },
+  {
+    "title": "Prince Of Persia Warrior Within J2ME (GBA Port) [Free] [Action]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://luiscorreacespedes.itch.io/prince-of-persia-warrior-within-j2me-gba-port"
+  },
+  {
+    "title": "Patch Club [Free] [Simulation]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://azazelle01.itch.io/patch-club"
+  },
+  {
+    "title": "Arena - Maze of Death (Game Gear to C64) [Free] [Action]",
+    "version": "v1.0 New",
+    "category": "Arcade",
+    "image_url": "https://via.placeholder.com/300x400?text=No+Preview",
+    "download_url": "https://superduckuk.itch.io/arena-maze-of-death-game-gear-to-c64"
+  },
+  {
     "id": "bimbim",
     "title": "BimBim",
     "version": "vis",
